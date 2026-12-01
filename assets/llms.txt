@@ -1,0 +1,17 @@
+# Brand Name
+
+> One or two sentences describing what the business does, who it serves, and where it operates.
+
+## Key pages
+- [Home](https://example.com/): Overview of the business
+- [Services](https://example.com/services): What we offer and pricing approach
+- [About](https://example.com/about): Team, history, credentials
+- [Contact](https://example.com/contact): How to reach us
+
+## Resources
+- [Blog](https://example.com/blog): Guides and articles
+- [FAQ](https://example.com/faq): Answers to common questions
+
+## Optional
+- [Privacy Policy](https://example.com/privacy)
+- [Terms](https://example.com/terms)

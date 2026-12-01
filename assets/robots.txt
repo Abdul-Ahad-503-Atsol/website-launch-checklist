@@ -1,0 +1,27 @@
+# Starter robots.txt. Replace the domain and adjust disallow paths.
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /cart/
+Disallow: /checkout/
+
+# AI crawlers: this section is the site owner's decision.
+# Default below ALLOWS them for AI search visibility.
+# To block training/crawling, change "Allow: /" to "Disallow: /" for that bot.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://example.com/sitemap.xml
